@@ -3,23 +3,24 @@ title: "About"
 date: 2026-07-16
 ---
 
-Hi, I'm Priyanshu Dongre.
+Hi, I'm Priyanshu Dongre, a computer science senior at NC State University in Raleigh, graduating in December 2026.
 
-I'm a computer science senior at NC State University in Raleigh, working toward my B.S. since January 2023. I build backend systems and AI-powered services, and I care about distributed systems, reliability, and clean APIs.
+I like building the layer underneath applications: observability agents, debugging tools and distributed systems. Most of what I build is about understanding how something works from the inside, then measuring it. See my [projects](/projects/).
 
-## What I do
+## Experience
 
-Right now I'm an undergraduate teaching assistant for NC State's software development labs (CSC217), where I mentor 36 students on OOP, data structures, and recursion in Java, review their code, and help refine lab exercises with instructors.
+**Undergraduate Teaching Assistant, NC State** (Aug 2025 – present). I mentor 36 students per semester in the Java software development labs, taking them from OOP, data structures and recursion to working code. I review their submissions and bring recurring pain points back to instructors to improve the labs.
 
-## Projects
+**Open source, RepoFleet** (Jul 2026). Fixed an input-validation bug in a multi-repo Git CLI written in Go, added 7 unit tests for invalid-input edge cases, and got the PR [merged upstream](https://github.com/mehranzand/repofleet).
 
-**NotifyHub** (2026, in progress): a fault-tolerant notification platform built on Spring Boot and RabbitMQ using the transactional outbox pattern, with bounded retries, dead-letter queues, multi-channel delivery (Server-Sent Events and HTML email), and a React console visualizing each notification's pipeline in real time. 100 percent unit test coverage enforced in CI.
+## Skills
 
-**WolfCafe** (2025) (Java, SpringBoot, ReactJS, Javascript):
-    WolfCafe was a CRUD application that I developed with my fellow classmates of CSC326. The secure backend of the application was written in Java using the SpringBoot frame work. The frontend was in ReactJs and frontend APIs were written in Javascript.
+- **Languages:** Java, Go, Python, C, SQL, Shell
+- **Systems & infra:** Linux, eBPF, Docker, Prometheus, Grafana, Apache ZooKeeper, GitHub Actions
+- **Frameworks:** Spring Boot, Hibernate, Django, FastAPI, React
+- **Data & cloud:** PostgreSQL, MySQL, MongoDB, DynamoDB, AWS Lambda, Amazon Bedrock
+- **AI tooling:** LangGraph, LangChain, Anthropic and OpenAI APIs
 
-## Tools I reach for
+## Contact
 
-Java and Spring Boot, Python (Django, FastAPI), TypeScript and React, SQL, Docker, RabbitMQ, and GitHub Actions. On the AI side: RAG pipelines, LangGraph/LangChain.
-
-Find me on [GitHub](https://github.com/PriyanshuAnsh) or [LinkedIn](https://linkedin.com/in/priyanshudongre), or email me at priyanshudongre@gmail.com.
+[Resume (PDF)](/resume/Priyanshu_Dongre_Resume.pdf) · [GitHub](https://github.com/PriyanshuAnsh) · [LinkedIn](https://linkedin.com/in/priyanshudongre) · [priyanshudongre@gmail.com](mailto:priyanshudongre@gmail.com)

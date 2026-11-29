@@ -1,4 +1,4 @@
-baseURL = 'http://localhost:1313/'
+baseURL = 'https://priyanshuansh.github.io/'
 locale = 'en-US'
 title = 'Priyanshu Dongre'
 theme = 'void'
@@ -9,12 +9,17 @@ theme = 'void'
     email = "priyanshudongre@gmail.com"
     linkedin = "https://linkedin.com/in/priyanshudongre"
   [params.avatar]
-    url = "https://priyanshuansh.github.io/static-portfolio/images/avatar.png"
+    url = "/images/avatar.png"
 
 [[menus.main]]
 name = 'Home'
 pageRef = '/'
 weight = 10
+
+[[menus.main]]
+name = 'Projects'
+pageRef = '/projects'
+weight = 15
 
 [[menus.main]]
 name = 'Posts'
@@ -30,6 +35,11 @@ weight = 30
 name = 'About'
 pageRef = '/about'
 weight = 40
+
+[[menus.main]]
+name = 'Resume'
+url = '/resume/Priyanshu_Dongre_Resume.pdf'
+weight = 50
 
 [markup]
   [markup.tableOfContents]
