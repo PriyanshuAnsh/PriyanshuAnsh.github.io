@@ -1,0 +1,36 @@
+{{ define "main" }}
+<article class="max-w-4xl mx-auto bg-white dark:bg-slate-900 rounded-lg shadow-md overflow-hidden">
+  <header class="border-b border-gray-100 dark:border-slate-700">
+    <div class="article-inner py-8">
+      <a href="{{ "/projects/" | relLangURL }}" class="text-sm text-gray-500 hover:text-blue-600 transition-colors">&larr; All projects</a>
+      <h1 class="mt-3 text-3xl sm:text-4xl font-bold text-gray-900 dark:text-gray-100 mb-3">{{ .Title }}</h1>
+      <p class="text-lg text-gray-600 dark:text-gray-300">{{ .Params.summary }}</p>
+      <div class="mt-4 flex flex-wrap items-center gap-3 text-sm">
+        {{ with .Params.period }}<span class="text-gray-500 dark:text-gray-400">{{ . }}</span>{{ end }}
+        {{ with .Params.status }}<span class="bg-blue-50 text-blue-700 dark:bg-slate-700/50 dark:text-blue-300 px-2 py-1 rounded">{{ . }}</span>{{ end }}
+        {{ with .Params.repo }}
+          <a href="{{ . }}" target="_blank" rel="noopener" class="inline-flex items-center text-blue-600 hover:text-blue-700 dark:text-blue-300">View code on GitHub &rarr;</a>
+        {{ else }}
+          <span class="text-gray-500 dark:text-gray-400">Code private</span>
+        {{ end }}
+      </div>
+    </div>
+  </header>
+
+  <div class="article-inner article-prose py-7 prose prose-sm sm:prose lg:prose-lg max-w-none">
+    {{ .Content }}
+    <h2>Tech stack</h2>
+  </div>
+  <div class="article-inner pb-8 flex flex-wrap gap-2">
+    {{ range .Params.stack }}<span class="tag-chip text-sm bg-gray-100 dark:bg-slate-800 text-gray-700 dark:text-gray-300 px-3 py-1 rounded">{{ . }}</span>{{ end }}
+  </div>
+
+  <footer class="py-6 bg-gray-50 dark:bg-slate-800 border-t border-gray-100 dark:border-slate-700">
+    <div class="article-inner flex justify-between gap-4 text-sm">
+      {{/* Hugo's PrevInSection/NextInSection run opposite to weight order. */}}
+      {{ with .NextInSection }}<a href="{{ .RelPermalink }}" class="text-gray-600 dark:text-gray-300 hover:text-blue-600">&larr; {{ .Title }}</a>{{ else }}<span></span>{{ end }}
+      {{ with .PrevInSection }}<a href="{{ .RelPermalink }}" class="text-gray-600 dark:text-gray-300 hover:text-blue-600">{{ .Title }} &rarr;</a>{{ end }}
+    </div>
+  </footer>
+</article>
+{{ end }}
