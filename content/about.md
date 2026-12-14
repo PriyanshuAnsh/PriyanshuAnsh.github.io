@@ -3,13 +3,13 @@ title: "About"
 date: 2026-07-16
 ---
 
-Hi, I'm Priyanshu Dongre, a computer science senior at NC State University in Raleigh, graduating in December 2026.
+Hi, I'm Priyanshu Dongre, a software engineer with a B.S. in Computer Science from NC State University (December 2026).
 
 I like building the layer underneath applications: observability agents, debugging tools and distributed systems. Most of what I build is about understanding how something works from the inside, then measuring it. See my [projects](/projects/).
 
 ## Experience
 
-**Undergraduate Teaching Assistant, NC State** (Aug 2025 – present). I mentor 36 students per semester in the Java software development labs, taking them from OOP, data structures and recursion to working code. I review their submissions and bring recurring pain points back to instructors to improve the labs.
+**Undergraduate Teaching Assistant, NC State** (Aug 2025 – Dec 2026). I mentored 36 students per semester in the Java software development labs, taking them from OOP, data structures and recursion to working code, reviewed their submissions, and brought recurring pain points back to instructors to improve the labs.
 
 **Open source, RepoFleet** (Jul 2026). Fixed an input-validation bug in a multi-repo Git CLI written in Go, added 7 unit tests for invalid-input edge cases, and got the PR [merged upstream](https://github.com/mehranzand/repofleet).
 
