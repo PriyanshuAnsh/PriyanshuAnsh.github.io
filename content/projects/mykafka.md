@@ -2,7 +2,7 @@
 title: "MyKafka"
 summary: "A distributed message broker built from scratch to learn how Kafka works inside."
 stack: ["Java", "Apache ZooKeeper", "TCP sockets", "ByteBuffer serialization", "Maven"]
-weight: 3
+weight: 5
 repo: "https://github.com/PriyanshuAnsh/MyKafka"
 period: "Jul \u2013 Aug 2026"
 featured: true

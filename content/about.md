@@ -5,7 +5,7 @@ date: 2026-07-16
 
 Hi, I'm Priyanshu Dongre, a software engineer with a B.S. in Computer Science from NC State University (December 2026).
 
-I like building the layer underneath applications: observability agents, debugging tools and distributed systems. Most of what I build is about understanding how something works from the inside, then measuring it. See my [projects](/projects/).
+I like building the layer underneath applications: LLM serving, search and retrieval, observability agents, debugging tools and distributed systems. Most of what I build is about understanding how something works from the inside, then measuring it. See my [projects](/projects/).
 
 ## Experience
 
@@ -15,7 +15,8 @@ I like building the layer underneath applications: observability agents, debuggi
 
 ## Skills
 
-- **Languages:** Java, Go, Python, C, SQL, Shell
+- **Languages:** Python, Java, Go, C, SQL, TypeScript, Shell
+- **ML & LLMs:** PyTorch, Hugging Face (Transformers, sentence-transformers), vLLM, ONNX Runtime, embedding fine-tuning, Apache Lucene (BM25, HNSW)
 - **Systems & infra:** Linux, eBPF, Docker, Prometheus, Grafana, Apache ZooKeeper, GitHub Actions
 - **Frameworks:** Spring Boot, Hibernate, Django, FastAPI, React
 - **Data & cloud:** PostgreSQL, MySQL, MongoDB, DynamoDB, AWS Lambda, Amazon Bedrock

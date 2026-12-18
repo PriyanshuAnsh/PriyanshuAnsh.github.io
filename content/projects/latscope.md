@@ -2,7 +2,7 @@
 title: "latscope"
 summary: "Zero-instrumentation per-process syscall and TCP latency for Linux, powered by eBPF."
 stack: ["Go", "eBPF", "cilium/ebpf (CO-RE)", "C", "Prometheus", "Grafana", "Docker", "GitHub Actions"]
-weight: 1
+weight: 3
 repo: "https://github.com/PriyanshuAnsh/latscope"
 period: "Nov 2026"
 featured: true
