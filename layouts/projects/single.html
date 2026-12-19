@@ -8,6 +8,9 @@
       <div class="mt-4 flex flex-wrap items-center gap-3 text-sm">
         {{ with .Params.period }}<span class="text-gray-500 dark:text-gray-400">{{ . }}</span>{{ end }}
         {{ with .Params.status }}<span class="bg-blue-50 text-blue-700 dark:bg-slate-700/50 dark:text-blue-300 px-2 py-1 rounded">{{ . }}</span>{{ end }}
+        {{ with .Params.demo }}
+          <a href="{{ . }}" target="_blank" rel="noopener" class="inline-flex items-center text-blue-600 hover:text-blue-700 dark:text-blue-300">Watch the demo &rarr;</a>
+        {{ end }}
         {{ with .Params.repo }}
           <a href="{{ . }}" target="_blank" rel="noopener" class="inline-flex items-center text-blue-600 hover:text-blue-700 dark:text-blue-300">View code on GitHub &rarr;</a>
         {{ else }}

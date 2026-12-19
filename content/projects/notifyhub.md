@@ -2,7 +2,7 @@
 title: "NotifyHub"
 summary: "A fault-tolerant notification platform built on the transactional outbox pattern."
 stack: ["Java", "Spring Boot", "RabbitMQ", "PostgreSQL", "Server-Sent Events", "React", "Docker Compose", "GitHub Actions"]
-weight: 6
+weight: 7
 repo: "https://github.com/PriyanshuAnsh/NotifyHub"
 period: "2026"
 featured: true

@@ -2,7 +2,7 @@
 title: "agentrr"
 summary: "A record/replay debugger for AI coding agents: rr for Claude Code."
 stack: ["Java 21", "Virtual threads", "JDK HttpServer", "Jackson", "Maven"]
-weight: 4
+weight: 5
 repo: "https://github.com/PriyanshuAnsh/agentrr"
 period: "Nov 2026"
 featured: true
