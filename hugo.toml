@@ -38,7 +38,8 @@ weight = 40
 
 [[menus.main]]
 name = 'Resume'
-url = '/resume/Priyanshu_Dongre_Resume.pdf'
+# Absolute on purpose: Hugo lowercases relative menu URLs, which 404s on GitHub Pages.
+url = 'https://priyanshuansh.github.io/resume/Priyanshu_Dongre_Resume.pdf'
 weight = 50
 
 [markup]
