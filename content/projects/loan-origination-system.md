@@ -1,5 +1,6 @@
 ---
 title: "Loan Origination System"
+draft: true
 summary: "Backend for a consumer-lending platform, from application to funded loan."
 stack: ["Python", "FastAPI", "SQLAlchemy 2", "PostgreSQL", "Alembic", "Pydantic v2", "PyJWT", "pytest", "uv"]
 weight: 10
