@@ -18,7 +18,12 @@
 <style>
   /* Minimal pre-CSS paint to avoid white flash on dark */
   html.dark, html.dark body { background-color: #0b1220; }
-  html { color-scheme: light dark; }
+  /* Follow the toggle, not the OS, so default text color matches the background */
+  html { color-scheme: light; }
+  html.dark { color-scheme: dark; }
+  /* Theme CSS only styles table headers for light mode */
+  .dark .prose table th { background-color: #1e293b; border-color: #334155; }
+  .dark .prose table td { border-color: #334155; }
   </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
